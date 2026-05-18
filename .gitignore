@@ -1,0 +1,23 @@
+# Python environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# System
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Project outputs (optional - remove if you want to track these)
+# results/
+# *.log
